@@ -86,7 +86,7 @@ También puedes crear un nuevo artículo seleccionando el icono **+** en el Men�
 permisos de Administrador. Permite la visualización de imágenes y enlaces en los artículos usando
 diseños estandarizados.
 
-![Editar artículos pestaña de imágenes y enlaces](../../../es/images/articles/articles-edit/02-images-tab.png)
+![Editar artículos pestaña de imágenes y enlaces](../../../es/images/articles/articles-edit/02-images-and-links-tab.png)
 
 #### Imagen Introductoria
 
@@ -201,7 +201,7 @@ aparecerá como una pestaña separada.
 **Nota:** Esto puede estar oculto por un usuario con permisos de Administrador en las
 Opciones del Artículo.
 
-![Pestaña Configurar pantalla de edición](../../../es/images/articles/articles-edit/05-editor-tab.png)
+![Pestaña Configurar pantalla de edición](../../../es/images/articles/articles-edit/05-configure-edit-screen-tab.png)
 
 - **Opciones de Publicación** Si se selecciona Ocultar, la pestaña de Opciones de Publicación
   no se mostrará en el Backend. Esto significa que los usuarios del Backend no

@@ -44,7 +44,6 @@ Para editar un elemento de menú Opciones de Plantilla de Pantalla existente:
 
 ## Captura de Pantalla del Front End
 
-![Opciones de plantilla de visualización formulario del front end](../../../../en/images/menu-items/configuration/display-template-options/02-frontend.png)
+![Opciones de plantilla de visualización formulario del front end](../../../../es/images/menu-items/configuration/display-template-options/02-frontend.png)
 
 *Traducido por openai.com*
-

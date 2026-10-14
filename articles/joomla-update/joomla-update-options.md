@@ -1,48 +1,61 @@
 <!--
 {
-  "source": "https://docs.joomla.org/Help4.x:Joomla_Update:_Options",
-  "title": "Mise à jour Joomla : Options",
-  "description": "", 
-  "author": ""
+    "source": "https://docs.joomla.org/Help4.x:Joomla_Update:_Options",
+    "title": "Actualizaci\u00f3n de Joomla: Opciones",
+    "description": " ",
+    "author": ""
 }
 -->
 
 ## Descripción
 
-La página de Actualización de Joomla: Opciones se utiliza para configurar parámetros que controlan el proceso de actualización del núcleo de Joomla.
+La página Actualización de Joomla: Opciones se utiliza para establecer parámetros que controlan el proceso de actualización del núcleo de Joomla.
 
-### Elementos Comunes
+### Elementos comunes
 
-Algunos aspectos de esta página se cubren en artículos de ayuda separados:
+Algunos aspectos de esta página se tratan en artículos de ayuda independientes:
 
 * [Barras de herramientas](jdocmanual?article=help/common-elements/toolbars)
 
 ## Cómo acceder
 
-- Selecciona **Sistema → Panel de actualización → Joomla** desde el menú del Administrador. Luego...
-  - Selecciona el botón **Opciones** en la Barra de herramientas.
+- Seleccione **Sistema → Panel de actualización → Joomla** en el menú de administración. Después...
+  - Seleccione el botón **Opciones** en la barra de herramientas.
 
 ## Captura de pantalla
 
-![Opciones de actualización de Joomla](../../../es/images/joomla-update/joomla-update-options/01-update-source.png)
+![Origen de actualización de las opciones de actualización de Joomla](../../../es/images/joomla-update/joomla-update-options/01-update-source.png)
 
-## Campos del Formulario
+## Campos del formulario
 
-### Actualizar Pestaña de Origen
+### Pestaña Origen de actualización
 
-- **Canal de Actualización**
-  - **Predeterminado** Esta configuración hace que Joomla muestre un aviso cuando una nueva versión menor o de parche esté disponible para la versión mayor actual.
-  - **Joomla Siguiente** Esta configuración hace que Joomla muestre un aviso cuando una nueva versión mayor estable esté disponible y todas las versiones menores y extensiones existentes estén actualizadas.
-  - **Pruebas** Para probadores de Joomla. Aparecerán más campos.
-  - **URL Personalizada** Para desarrolladores de Joomla. Aparecerán más campos.
-- **Estabilidad Mínima** La estabilidad mínima de las actualizaciones de las extensiones que te gustaría ver. Desarrollo es lo menos estable, Estable es calidad de producción. Si una extensión no especifica un nivel, se asume que es Estable.
+- **Canal de actualización**
+  - **Predeterminado** Esta configuración hace que Joomla muestre un aviso cuando hay disponible una nueva versión menor o de parche para la versión principal actual. 
+  - **Joomla Next** Esta configuración hace que Joomla muestre un aviso cuando hay disponible una nueva versión principal estable y todas las versiones menores y extensiones existentes están actualizadas.
+  - **URL personalizada** Para desarrolladores de Joomla. Aparecerán más campos.
+- **Estabilidad mínima** La estabilidad mínima de las actualizaciones de extensiones que desea ver. Desarrollo es el nivel menos estable; Estable es de calidad de producción. Si una extensión no especifica un nivel, se considera Estable.
   - **Desarrollo** Para sitios de desarrolladores de Joomla.
-  - **Alfa** Para sitios de prueba Alfa.
-  - **Beta** Para sitios de prueba Beta.
-  - **Candidato a Lanzamiento** Para sitios de candidato a lanzamiento.
+  - **Alfa** Para sitios de pruebas alfa.
+  - **Beta** Para sitios de pruebas beta.
+  - **Candidata a versión** Para sitios que prueban candidatas a versión.
   - **Estable** Para sitios de producción.
-- **Casilla de verificación de extensiones potencialmente incompatibles** Muestra la casilla en la verificación previa a la actualización si alguna de las extensiones instaladas en tu sitio es potencialmente incompatible con la versión de Joomla a la que estás actualizando. *Nota:* la casilla se muestra al actualizar a una nueva versión de la familia Joomla (versión menor o mayor).
-- **Casilla de verificación de confirmación de respaldo** Muestra la casilla para confirmar que has hecho una copia de seguridad y estás listo para actualizar en el paso final antes de que la actualización se aplique realmente.
+- **URL personalizada** Si se seleccionó una URL personalizada en el canal de actualización, aquí aparece un campo para introducir la URL.
+- **Casilla de extensiones potencialmente incompatibles** Muestra la casilla en la comprobación previa a la actualización si alguna de las extensiones instaladas en su sitio es potencialmente incompatible con la versión de Joomla a la que está actualizando. 
+  *Nota:* la casilla se muestra al actualizar a una nueva familia de versiones de Joomla (versión menor o principal).
+- **Casilla de confirmación de copia de seguridad** Muestra la casilla para confirmar que ha realizado una copia de seguridad y que está preparado para actualizar en el último paso antes de que la actualización se aplique realmente. 
+
+### Pestaña Actualizaciones automatizadas
+
+*Las actualizaciones automatizadas están disponibles a partir de Joomla 5.4 para sitios accesibles públicamente en Internet. Si su sitio está detrás de un cortafuegos o no es accesible públicamente, como en un entorno de pruebas local, deberá actualizarlo manualmente.*
+
+![Origen de actualización de las opciones de actualización de Joomla](../../../es/images/joomla-update/joomla-update-options/02-automated-updates.png)
+
+- **Actualización automatizada** Cuando se establece en *Sí*, su sitio se actualizará automáticamente a la última versión menor o de parche (incluidos los parches de seguridad) en cuanto esté disponible. Las versiones principales no están incluidas.
+- **Token de actualización** Este es un token que identifica este sitio. Lo crea el servidor remoto de actualización de Joomla y el usuario no puede cambiarlo.
+- **Última comprobación** La fecha más reciente en la que su sitio se puso en contacto con el servidor de actualización.
+- **Enviar correo electrónico a los grupos de usuarios** Todos los usuarios de los grupos seleccionados recibirán correos electrónicos sobre las actualizaciones automatizadas correctas o fallidas. Si no se encuentran usuarios, los correos electrónicos se envían a todos los superusuarios. Los destinatarios deben tener activada la opción Recibir correos electrónicos del sistema.
+
+Utilice el botón *Alternar ayuda contextual* para obtener más detalles.
 
 *Traducido por openai.com*
-

@@ -1,65 +1,83 @@
 <!--
 {
-  "source": "https://docs.joomla.org/Help4.x:Joomla_Update",
-  "title": "Mise à jour Joomla: Introducción",
-  "description": "", 
-  "author": ""
+    "source": "https://docs.joomla.org/Help4.x:Joomla_Update",
+    "title": "Actualizaci\u00f3n de Joomla: Introducci\u00f3n",
+    "description": " ",
+    "author": ""
 }
 -->
 
 ## Descripción
 
-Esta página permite actualizar Joomla! utilizando un paquete de actualización del 
-repositorio de código de Joomla!. Es mejor y más seguro dejar que Joomla se actualice
-a sí mismo usando este método.
+Esta página permite actualizar Joomla! utilizando un paquete de actualización del
+repositorio de código de Joomla!. Es mejor y más seguro permitir que Joomla se
+actualice automáticamente mediante este método.
 
-## Cómo Acceder
+## Cómo acceder
 
-En el **Panel de Notificaciones del Tablero de Inicio** el ícono de Joomla tendrá uno de dos mensajes:
+En el **Panel de inicio → Panel de notificaciones**, el icono de Joomla mostrará
+uno de estos dos mensajes:
 - **Joomla está actualizado**
-- **X.Y.Z Disponible - ¡Actualizar ahora!**
+- **X.Y.Z disponible - ¡Actualizar ahora!**
 
-Selecciona el ícono.
+Seleccione el icono.
 
-Además, el **Sistema → Panel de Actualización → Joomla** mostrará una marca de verificación, indicando que está actualizado, o un número de versión, indicando que hay una nueva versión disponible.
+Además, **Sistema → Panel de actualización → Joomla** mostrará una marca de
+verificación, lo que significa que está actualizado, o un número de versión, lo
+que significa que hay una nueva versión disponible.
 
-## Captura de Pantalla
+## Captura de pantalla
 
-Si tu sitio está actualizado, verás esta pantalla:
+Si su sitio está actualizado, verá esta pantalla:
 
-![Subir & Actualizar](../../../en/images/joomla-update/joomla-update/01-upload-update-up-to-date.png)
+![Carga y actualización: actualizado](../../../en/images/joomla-update/joomla-update/01-upload-update-up-to-date.png)
 
-Si hay una actualización disponible, verás esta pantalla:
+Si hay una actualización disponible, verá esta pantalla:
 
-![Subir & Actualizar](../../../en/images/joomla-update/joomla-update/02-upload-update-available.png)
+![Carga y actualización: actualización disponible](../../../en/images/joomla-update/joomla-update/02-upload-update-available.png)
 
-Si estás actualizando una versión mayor o menor, verás una pantalla de verificación previa a la actualización:
+Si está actualizando una versión principal o secundaria, verá una pantalla de
+comprobación previa a la actualización:
 
-![verificación previa a la actualización](../../../en/images/joomla-update/joomla-update/03-upload-update-pre-update-check.png)
+![Carga y actualización: comprobación previa a la actualización](../../../en/images/joomla-update/joomla-update/03-upload-update-pre-update-check.png)
 
-Selecciona cada uno de los tres elementos del menú para ver si algo necesita atención.
+Seleccione cada uno de los tres elementos del menú para comprobar si hay algo
+que requiera atención.
 
-## Iniciar Actualización
+## Iniciar actualización
 
-Si no tienes la última versión de Joomla, puedes instalar la última actualización desde esta página. Para hacerlo, asegúrate de haber tomado una copia de seguridad y marca la casilla de verificación **Soy consciente...** para indicar que lo has hecho. Luego, selecciona el botón **Iniciar Actualización** y Joomla instalará la última versión.
+Si no está utilizando la versión más reciente de Joomla, puede instalar la
+última actualización desde esta página. Para ello, asegúrese de haber realizado
+una copia de seguridad y marque la casilla **Soy consciente de que...** para
+indicar que lo ha hecho. A continuación, seleccione el botón **Iniciar
+actualización** y Joomla instalará la versión más reciente.
 
-La pantalla de actualización muestra una barra de progreso mientras la actualización está en curso.
+La pantalla de actualización muestra una barra de progreso mientras la
+actualización está en curso.
 
-### Subir y Actualizar
+### Cargar y actualizar
 
-Puedes usar este botón para actualizar Joomla si tu servidor está detrás de un cortafuegos o si no puede contactar con los servidores de actualización. Primero descarga el Paquete de Actualización de Joomla en formato ZIP desde la página oficial de descarga de Joomla.
+Puede utilizar este botón para actualizar Joomla si su servidor está detrás de
+un cortafuegos o no puede ponerse en contacto con los servidores de
+actualización por algún otro motivo. Primero, descargue el paquete de
+actualización de Joomla en formato ZIP desde la página oficial de descargas de
+Joomla.
 
-Debes tener configurado tu *upload_max_filesize* y *post_max_size* de PHP a 64Mb y tu límite de memoria PHP a 256 Mb. De lo contrario, la actualización puede fallar. ¡Una buena razón para hacer esa copia de seguridad!
+Debe tener *upload_max_filesize* y *post_max_size* de PHP establecidos en 64 Mb
+y el límite de memoria de PHP establecido en 256 Mb. De lo contrario, la
+actualización puede fallar. ¡Otra buena razón para realizar esa copia de
+seguridad!
 
-![subir e instalar](../../../en/images/joomla-update/joomla-update/04-upload-update-upload-install.png)
+![Cargar y actualizar: cargar e instalar](../../../en/images/joomla-update/joomla-update/04-upload-update-upload-install.png)
 
-## Opciones de Actualización
+## Opciones de actualización
 
-El botón de Opciones de la Barra de Herramientas te permite seleccionar el tipo de actualización:
+El botón de opciones de la barra de herramientas permite seleccionar el tipo de
+actualización:
 
-- **Por Defecto** Esto se utiliza para los sitios configurados para permanecer con la versión instalada.
-- **Joomla Siguiente** Esto se utiliza para los sitios que normalmente pasan a la siguiente versión mayor tan pronto como se lanza una versión estable.
-- **URL Personalizada** Para que los desarrolladores seleccionen una fuente de actualización.
+- **Predeterminada** Se utiliza para sitios configurados para permanecer en la versión instalada.
+- **Joomla Next** Se utiliza para sitios que normalmente pasan a la siguiente
+  versión principal tan pronto como se publica una versión estable.
+- **URL personalizada** Para que los desarrolladores seleccionen una fuente de actualización.
 
 *Traducido por openai.com*
-
