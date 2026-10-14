@@ -77,7 +77,7 @@ Para editar un ítem de menú:
 
 Esta captura de pantalla muestra la plantilla Frontend de Joomla **Cassiopeia** con todas las opciones de diseño de edición configuradas en 'Ocultar'.
 
-[articles-create-article-frontend.png](../../../../en/images/menu-items/articles/create-article-frontend.png)
+[articles-create-article-frontend.png](../../../../es/images/menu-items/articles/create-article/03-frontend.png)
 
 ## Consejos
 

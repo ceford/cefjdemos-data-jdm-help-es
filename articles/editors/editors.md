@@ -23,7 +23,7 @@ se establece en el plugin Editor - TinyMCE.
 El conjunto de barra de herramientas 2 proporciona una fila de botones, como se muestra a continuación. El conjunto está
 asignado de forma predeterminada al grupo de usuarios Público.
 
-![Barra de herramientas 2 de TinyMCE](../../../en/images/editors/editors/01-set-2.png)
+![Barra de herramientas 2 de TinyMCE](../../../es/images/editors/editors/01-set-2.png)
 
 - Los botones permiten aplicar a un texto: negrita, subrayado o tachado.
 - Deshacer y rehacer.
@@ -38,7 +38,7 @@ asignado de forma predeterminada al grupo de usuarios Público.
 El conjunto de barra de herramientas 1 proporciona dos filas de botones, como se muestra a continuación. El conjunto
 está asignado de forma predeterminada a los grupos de usuarios Gestor y Registrado.
 
-![Barra de herramientas 1 de TinyMCE](../../../en/images/editors/editors/02-set-1.png)
+![Barra de herramientas 1 de TinyMCE](../../../es/images/editors/editors/02-set-1.png)
 
 Esta opción proporciona todos los mismos botones documentados anteriormente en la barra de herramientas
 del conjunto 2. Además, están disponibles las siguientes opciones.
@@ -51,7 +51,7 @@ del conjunto 2. Además, están disponibles las siguientes opciones.
 Artículo: el ejemplo muestra cómo crear fácilmente un enlace a cualquier artículo del
 sitio actual.
 
-![Ventana modal del selector de enlaces de TinyMCE](../../../en/images/editors/editors/03-link-button.png)
+![Ventana modal del selector de enlaces de TinyMCE](../../../es/images/editors/editors/03-link-button.png)
 
 Para crear un enlace al artículo deseado:
 
@@ -70,7 +70,7 @@ artículo. Un salto de página permite la navegación entre páginas cuando el a
 muestra en una presentación. Esto resulta útil para artículos largos. Al pulsar este
 botón, se muestra una ventana como la siguiente:
 
-![Formulario de salto de página de TinyMCE](../../../en/images/editors/editors/04-pagebreak-button.png)
+![Formulario de salto de página de TinyMCE](../../../es/images/editors/editors/04-pagebreak-button.png)
 
 - **Título de la página**. Introduzca el título que se mostrará para la nueva página (por
   ejemplo, «Página 2»).
@@ -137,7 +137,7 @@ El conjunto de herramientas 0 proporciona las opciones de edición más
 extensas, como se muestra a continuación. El conjunto está asignado de forma
 predeterminada al grupo de usuarios Administrador, Editor y Superusuarios.
 
-![Conjunto de datos 0 de TinyMCE](../../../en/images/editors/editors/05-set-0.png)
+![Conjunto de datos 0 de TinyMCE](../../../es/images/editors/editors/05-set-0.png)
 
 Esta opción proporciona todos los mismos botones que se documentan en la barra
 de herramientas del conjunto 1 anterior. Además, están disponibles las
@@ -215,7 +215,7 @@ El «Editor - CodeMirror» está diseñado para facilitar la introducción de c�
 HTML en un artículo o una descripción. CodeMirror admite el resaltado de sintaxis
 y la finalización automática, como se muestra en esta captura de pantalla.
 
-![formulario de edición de codemirror](../../../en/images/editors/editors/06-codemirror.png)
+![formulario de edición de codemirror](../../../es/images/editors/editors/06-codemirror.png)
 
 - Los botones que se muestran debajo de la ventana de edición permiten acceder
   a enlaces de cualquier elemento del sitio.

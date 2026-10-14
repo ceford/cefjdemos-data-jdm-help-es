@@ -33,7 +33,7 @@ Algunos elementos de esta página están cubiertos en artículos de ayuda separa
 
 ## Captura de pantalla
 
-![Lista de visitas guiadas](../../../es/imágenes/visitas-guiadas/lista-de-visitas-guiadas.png)
+![Lista de visitas guiadas](../../../es/images/guided-tours/guided-tours/01-tours-list.png)
 
 ## Consejos
 

@@ -40,7 +40,7 @@ Para editar un elemento de menú de Formulario de Registro existente:
 
 ## Captura de pantalla
 
-![Pestaña de detalles del formulario de registro](../../../es/imágenes/elementos-del-menú/usuarios-pestaña-detalles-formulario-registro.png)
+![Pestaña de detalles del formulario de registro](../../../../es/images/menu-items/users/registration-form/01-details-tab.png)
 
 Todos los campos de entrada del formulario están cubiertos en los *Elementos Comunes*.
 

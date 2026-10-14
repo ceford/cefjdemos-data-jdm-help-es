@@ -25,7 +25,7 @@ La página *Plantillas: Personalizar Fuente* es donde se edita el código fuente
 
 ## Captura de pantalla
 
-![Plantillas personalizar pestaña del editor de Cassiopeia](../../../es/imágenes/plantillas/plantillas-personalizar-cassiopeia-editar-componente-pestaña-editor.png)
+![Plantillas personalizar pestaña del editor de Cassiopeia](../../../es/images/templates/templates-customise-source/01-editor-tab.png)
 
 ## Campos del Formulario
 

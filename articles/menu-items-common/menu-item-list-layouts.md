@@ -132,3 +132,4 @@ Los parámetros del diseño de lista varían de un componente a otro. Los siguie
 - **Formato de Fecha** Cadena de formato opcional para controlar el formato de la fecha (si se muestra). Si se deja en blanco, la fecha usará el formato DATE_FORMAT_LC1 del archivo de idioma (por ejemplo, `D M Y` para *31 de diciembre de 2012* o `m-d-y` para *12-31-12*).
 
 *Traducido por openai.com*
+
