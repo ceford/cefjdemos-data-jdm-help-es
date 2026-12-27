@@ -32,6 +32,17 @@ Algunos elementos de esta página se tratan en artículos de ayuda separados:
 
 ![Lista de actualización de extensiones](../../../es/images/extensions/extensions-update/01-update-list.png)
 
+## Actualizaciones de seguridad
+
+A partir de Joomla 5.4.9 y 6.2, una etiqueta debajo del nombre muestra que una actualización corrige un problema de seguridad y la gravedad de ese problema:
+
+- **Critical** (crítico) o **High** (alto): una etiqueta roja. Instala la actualización lo antes posible.
+- **Medium** (medio) o **Bajo**: una etiqueta naranja.
+
+La etiqueta muestra el problema más grave corregido desde la versión que tienes instalada. Puede ser un problema corregido en una versión anterior a la que está disponible ahora.
+
+El desarrollador de la extensión proporciona esta información. Una actualización sin etiqueta también puede corregir un problema de seguridad.
+
 ## Consejos
 
 - Solo las extensiones que soportan el sistema de actualización de Joomla! serán listadas en esta pantalla. Si usas extensiones que no soportan el sistema de actualización o no estás seguro, consulta el sitio web del desarrollador de la extensión.
