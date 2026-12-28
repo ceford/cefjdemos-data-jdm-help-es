@@ -55,6 +55,12 @@ La parte izquierda de cada ícono enlaza a la lista de ítems. La parte derecha,
 - **Configuración Global**
   La página de configuración global tiene parámetros que afectan a todo el sitio Joomla. Esto hace que la Configuración Global sea quizás una de las áreas más importantes en el Backend de Joomla. Aquí se pueden cambiar muchas opciones, incluyendo, pero no limitándose a Zona Horaria, Idioma, Configuración del Servidor, ajustes de Sesión y Meta Datos.
 
+#### Panel de notificaciones
+
+Muestra si algo necesita tu atención, como actualizaciones, reemplazos modificados o solicitudes de privacidad urgentes. El verde significa que todo está bien. El naranja o el rojo significa que deberías echar un vistazo: selecciona la notificación para ir a la página correspondiente.
+
+La notificación de extensiones es roja cuando hay actualizaciones. A partir de Joomla 5.4.9 y 6.2, también nombra cada extensión que tiene una actualización de seguridad. Instala primero esas actualizaciones.
+
 ## Consejos
 
 Acceder desde otras páginas: selecciona el Logotipo de Joomla.
